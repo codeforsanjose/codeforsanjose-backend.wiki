@@ -4,7 +4,7 @@ Background jobs are processed via the [Sucker Punch](https://github.com/brandonh
 
 ### Active Job
 
-Active Job provides a generic interface to managing background jobs for Rails. Sucker Punch is support but delaying work is not. I use the [whenever](https://github.com/javan/whenever) gem to control timed execution of jobs.
+Active Job provides a generic interface to managing background jobs for Rails. Sucker Punch is supported but delaying work is not. The [whenever](https://github.com/javan/whenever) gem is used to control timed execution of jobs.
 
 ### Configuring
 
