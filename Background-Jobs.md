@@ -6,4 +6,4 @@ Background jobs are processed via the [Sucker Punch](https://github.com/brandonh
 
 Active Job provides a generic interface to managing background jobs for Rails. Sucker Punch is support but delaying work is not. I use the [whenever](https://github.com/javan/whenever) gem to control timed execution of jobs.
 
-See: [[meetup integration|meetup-integration]]
+See: [[Meetup Integration|meetup-integration]]
