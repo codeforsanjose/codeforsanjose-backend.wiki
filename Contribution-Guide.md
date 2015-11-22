@@ -43,7 +43,9 @@ git checkout develop
 git pull
 ```
 ```bash
-# If you are not a direct contributor then you'll want to click on the fork button in the top right corner of this repository to create a copy under your GitHub account.
+# If you are not a direct contributor then you'll want to click on
+# the fork button in the top right corner of this repository to create
+# a copy under your GitHub account.
 git clone git@github.com:<your username>/codeforsanjose.git
 git checkout develop
 git pull
@@ -57,17 +59,18 @@ semver inc <major|minor|patch>
 # Add sentence to change log.
 git add <path to work>
 git commit -m "a verbose explanation of what you did"
-git push -u remote origin user_model
+git push -u remote origin 'Feature/user_model'
 ```
 
 3. Submit a pull request:
 * If your push triggered a 'you just pushed...' message from GitHub then click on the the button provided by that pop up to create a pull request.
 * If not, then create a pull request and point it to your branch.
 * Make sure that you're attempting to merge into `develop` and not `production`.
-* If you want to link the pull request to a Waffle.io card then write 'this work closes #<issue_number' and Waffle will automatically link it.
+* If you want to link the pull request to a Waffle.io card then write 'this work closes #<issue_number>' and Waffle will automatically link it.
 * Get your code reviewed by another contributor. If there are no contributors who possess the same set of skills then get them to review it anyway but explain what the code does beforehand and why. Use it as an opportunity for discussion around the feature set, to transfer knowledge, and to possibly [rubber duck](https://en.wikipedia.org/wiki/Rubber_duck_debugging) your code.
-* Hound CI will automatically style check your code. Fix the style violations that it spits out.
+* Hound CI will automatically style check your code. Fix the style violations that it spits out. Git commit/Git add/Git push.
 * Once the code is reviewed then have your reviewer merge your code.
 
 NOTE: Tests *must* pass in order for the code to be merged.
+
 NOTE: Always do a `git pull` on `develop` before you start working to capture the latest changes.
