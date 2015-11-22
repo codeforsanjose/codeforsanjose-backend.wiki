@@ -74,3 +74,33 @@ git push -u remote origin 'Feature/user_model'
 NOTE: Tests *must* pass in order for the code to be merged.
 
 NOTE: Always do a `git pull` on `develop` before you start working to capture the latest changes.
+
+## For flair
+
+### Git flow
+If you would like to use [git flow](http://danielkummer.github.io/git-flow-cheatsheet/) you are more than welcome to. I use it and it's pretty nifty. If you see a `Feature\` prefix on a comment then that is git flow automating branch creation. It does need more typing than just plain git so I suggest creating shell aliases for the commands.
+
+### Git hooks
+[Git hooks](https://git-scm.com/book/en/v2/Customizing-Git-Git-Hooks) are just the best. For example, I use a git hook that appends the branch name for my feature or bug fix to my commits to better help find the commits related to that feature.
+
+Follow the directions in the linked git hooks document and throw this into the `commit-msg` file if you want to append a branch name to a file:
+
+```bash
+#!/bin/sh
+#
+# Automatically adds branch name and branch description to every commit message.
+#
+NAME=$(git branch | grep '*' | sed 's/* //')
+DESCRIPTION=$(git config branch."$NAME".description)
+
+echo "$NAME"': '$(cat "$1") > "$1"
+if [ -n "$DESCRIPTION" ]
+then
+   echo "" >> "$1"
+   echo $DESCRIPTION >> "$1"
+fi
+```
+
+### Squashing commits
+
+This is more of a nitpick but it helps with finding a specific merge commit for a feature. It wraps up all the commits for a single branch so that it's just easier to find. I probably won't do this because you're welcome to try out the style if you want. Here is a [guide](http://gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html).
