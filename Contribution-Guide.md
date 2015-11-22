@@ -10,7 +10,7 @@ Small contributions that aren't from a trusted contributor won't be tested autom
 
 This project will try its best to adhere to [semver](http://semver.org/) i.e, a codified guide to versioning software. When a new feature is developed or a bug is fixed the version will need to be bumped to signify the change. I use the [semver](https://github.com/flazz/semver) gem to help with bumping the version from the command line and composing releases.
 
-While I fully support anyone to read through semver's documentation, I'll give a quick tl;dr. This software is meant to be a framework used by other brigades. Because it's used by other brigades, those brigades have to know what each 'snapshot' (read: version) of our code does. Semver is meant to provide meaning behind a code by using three separate digits.
+While I fully support anyone to read through semver's documentation I'll give a quick tl;dr. This software is meant to be a framework used by other brigades. Because it's used by other brigades, those brigades have to know what each 'snapshot' (read: version) of our code does. Semver is meant to provide meaning behind a code by using three separate digits.
 
 Major.Minor.Patch
 
