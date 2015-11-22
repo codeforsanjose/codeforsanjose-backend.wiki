@@ -14,9 +14,9 @@ While I fully support anyone to read through semver's documentation I'll give a 
 
 Major.Minor.Patch
 
-A major version bump means that a massive change took place and that application will probably have to be redeployed because a *backwards incompatible* version was released. Example: A library => model relationship changes which requires previous configuration options to become invalid.
+A major version bump means that a massive change took place and that application will probably have to be redeployed because a *backwards incompatible* version was released. Example: A library => model relationship change which requires previous configuration options to become invalid.
 
-A minor version is a *backwards compatible* addition or change to the core software and most development activity will be this type of version bump. Example: A new feature or model.
+A minor version is a *backwards compatible* addition or change to the core software. Most development activity will be this type of version bump. Example: A new feature or model.
 
 A patch version is a *backwards compatible* bug fix or application configuration change.
 
