@@ -103,4 +103,4 @@ fi
 
 ### Squashing commits
 
-This is more of a nitpick but it helps with finding a specific merge commit for a feature. It wraps up all the commits for a single branch so that it's just easier to find. I probably won't do this because you're welcome to try out the style if you want. Here is a [guide](http://gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html).
+This is more of a nitpick but it helps with finding a specific merge commit for a feature. It wraps up all the commits for a single branch so that it's just easier to find. I probably won't do this because I'm lazy but you're welcome to try out the style if you want. Here is a [guide](http://gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html).
