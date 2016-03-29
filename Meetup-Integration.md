@@ -2,7 +2,7 @@
 
 Meetup integration has a simple flow.
 
-A small library was written to establish a connection to Meetup's version two API and pull all upcoming events. The code from this library is integrated with the background job solution to continuously poll Meetup on a configurable time limit and pull data into SQLite via Active Record.
+A small library was written to establish a connection to Meetup's version two API and pull all upcoming events. The code from this library is integrated with a background job solution to continuously poll Meetup on a configurable time limit and pull data into SQLite via Active Record.
 
 ### Secrets
 
